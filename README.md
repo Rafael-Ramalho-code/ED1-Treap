@@ -3,7 +3,7 @@
 - **Nome:** Rafael Ramalho Pessoa Albuquerque de Brito
 - **Matrícula:** 20250018190
 - **Algoritmo escolhido:** 13 - Treap
-- **Vídeo:** LINK DO VÍDEO
+- **Vídeo:** https://youtu.be/_yHMhTfl0Wc
 
 ## Arquivos
 
