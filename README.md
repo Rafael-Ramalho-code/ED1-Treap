@@ -3,7 +3,6 @@
 ![CI](https://github.com/Rafael-Ramalho-code/ED1-Treap/actions/workflows/ci.yml/badge.svg)
 
 - **Nome:** Rafael Ramalho Pessoa Albuquerque de Brito
-- **Matrícula:** 20250018190
 - **Algoritmo escolhido:** 13 - Treap
 - **Vídeo:** https://youtu.be/_yHMhTfl0Wc
 
