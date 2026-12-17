@@ -1,5 +1,7 @@
 # Treap - Projeto Final de Estrutura de Dados I
 
+![CI](https://github.com/Rafael-Ramalho-code/ED1-Treap/actions/workflows/ci.yml/badge.svg)
+
 - **Nome:** Rafael Ramalho Pessoa Albuquerque de Brito
 - **Matrícula:** 20250018190
 - **Algoritmo escolhido:** 13 - Treap
@@ -11,12 +13,26 @@
 - `treap.c` - implementação (rotações, inserção, remoção, busca, impressão)
 - `main.c` - menu para usar a treap
 - `exemplo.txt` - entrada de exemplo
+- `testes.c` - testes automatizados (feitos depois da entrega)
+- `Makefile` - atalhos para compilar e testar
 
 ## Como compilar
 
 ```
 gcc main.c treap.c -o treap
 ```
+
+Ou, com `make`: `make treap`.
+
+## Testes
+
+```
+make test
+```
+
+O `testes.c` roda o exemplo do README e depois 20 mil inserções e remoções aleatórias. Depois de cada operação ele confere se a árvore continua sendo árvore de busca pelas chaves e heap de máximo pelas prioridades, e compara o conteúdo com um vetor de controle. Também insere 10 mil chaves em ordem crescente, que numa árvore de busca comum viraria uma lista, e confere que a altura continua pequena (fica em torno de 30).
+
+Os testes compilam com AddressSanitizer, então vazamento de memória ou acesso fora do lugar também faz o teste falhar.
 
 ## Como executar
 
